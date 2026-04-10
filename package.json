@@ -1,0 +1,13 @@
+{
+  "name": "charming-education",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev": "echo \"Run pnpm dev:web and pnpm dev:api in separate terminals.\"",
+    "dev:web": "python3 -m http.server 4173 --directory apps/web",
+    "dev:api": "node apps/api/src/server.mjs",
+    "docs:list": "find docs -type f | sort"
+  }
+}
+

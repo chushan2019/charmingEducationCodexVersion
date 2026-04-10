@@ -1,0 +1,10 @@
+{
+  "name": "@charming-education/api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.mjs"
+  }
+}
+
